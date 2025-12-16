@@ -1,5 +1,7 @@
 # This is Git's per-user configuration file.
 [user]
 # Please adapt and uncomment the following lines:
-name = egeyardimci
-email = ege.yardimci@sabanciuniv.edu
+	name = Ege Yardimci
+	email = ege.yardimci@sabanciuniv.edu
+[credential]
+	helper = osxkeychain
